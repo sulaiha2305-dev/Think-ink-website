@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThinkInk - Digital Marketing Blog | Tips, Strategies &amp; Guides</title>
+    <meta name="description" content="ThinkInk is a digital marketing blog covering SEO, social media, email marketing, content strategy, Google Ads, and web analytics. Learn actionable tips to grow your online presence.">
+    <meta name="keywords" content="digital marketing, SEO, social media marketing, email marketing, content marketing, Google Ads, web analytics">
+    <meta name="author" content="ThinkInk">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://thinkink.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ThinkInk - Digital Marketing Blog">
+    <meta property="og:description" content="Actionable digital marketing tips, strategies, and guides to grow your online presence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thinkink.com/">
+    <meta property="og:site_name" content="ThinkInk">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ThinkInk - Digital Marketing Blog">
+    <meta name="twitter:description" content="Actionable digital marketing tips, strategies, and guides to grow your online presence.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#DC2626',
+                            dark: '#B91C1C',
+                            black: '#111111',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "ThinkInk",
+        "description": "A digital marketing blog covering SEO, social media, email marketing, content strategy, and web analytics.",
+        "url": "https://thinkink.com/",
+        "publisher": {
+            "@type": "Organization",
+            "name": "ThinkInk"
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="max-w-4xl mx-auto px-4 py-6 flex items-center justify-between">
+            <a href="/" class="text-2xl font-bold text-brand-black">Think<span class="text-brand-red">Ink</span></a>
+            <ul class="flex gap-6 text-sm">
+                <li><a href="/" class="text-brand-red font-medium">Home</a></li>
+                <li><a href="#posts" class="text-gray-500 hover:text-brand-black transition">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-1">
+        <!-- Hero -->
+        <section class="max-w-4xl mx-auto px-4 py-16 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-brand-black mb-4">Digital Marketing,<br><span class="text-brand-red">Simplified.</span></h1>
+            <p class="text-gray-500 text-lg max-w-2xl mx-auto">Practical guides on SEO, social media, email marketing, and more. No fluff &mdash; just actionable insights to grow your online presence.</p>
+        </section>
+
+        <!-- Blog Posts Grid -->
+        <section id="posts" class="max-w-4xl mx-auto px-4 pb-20">
+            <h2 class="text-sm font-semibold text-brand-red uppercase tracking-widest mb-8">Latest Posts</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <!-- Post 1 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=80" alt="Laptop on a desk with SEO research and keyword planning tools" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">SEO</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/seo-basics-for-beginners.html" class="hover:text-brand-red transition">SEO Basics for Beginners: A Complete Guide</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Learn the fundamentals of search engine optimization &mdash; from keywords to on-page SEO &mdash; and start ranking higher on Google.</p>
+                        <a href="blog/seo-basics-for-beginners.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80" alt="Smartphone displaying social media app icons and notifications" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">Social Media</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/social-media-marketing-strategies.html" class="hover:text-brand-red transition">Social Media Marketing Strategies That Work</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Discover proven social media strategies to build your brand, engage your audience, and drive real results.</p>
+                        <a href="blog/social-media-marketing-strategies.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80" alt="Email inbox on a laptop screen showing marketing newsletters" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">Email Marketing</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/email-marketing-guide.html" class="hover:text-brand-red transition">The Ultimate Email Marketing Guide</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Master email marketing from list building to automation. Learn how to write emails that get opened and clicked.</p>
+                        <a href="blog/email-marketing-guide.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="Person writing content on a vintage typewriter" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">Content Strategy</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/content-marketing-tips.html" class="hover:text-brand-red transition">Content Marketing Tips to Drive Traffic</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Create content that attracts visitors, builds trust, and converts readers into customers with these proven tips.</p>
+                        <a href="blog/content-marketing-tips.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&fit=crop&w=800&q=80" alt="Google search engine on a phone screen representing paid and organic search" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">Paid vs Organic</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/google-ads-vs-organic-seo.html" class="hover:text-brand-red transition">Google Ads vs Organic SEO: Which Is Better?</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Compare paid advertising with organic search. Understand when to invest in Google Ads and when SEO is the smarter play.</p>
+                        <a href="blog/google-ads-vs-organic-seo.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Web analytics dashboard showing charts and traffic data" class="h-40 w-full object-cover" loading="lazy">
+                    <div class="p-6">
+                        <span class="text-xs text-gray-400 uppercase tracking-wide">Analytics</span>
+                        <h3 class="text-xl font-semibold text-brand-black mt-2 mb-3">
+                            <a href="blog/analytics-and-tracking.html" class="hover:text-brand-red transition">Web Analytics: Measuring What Matters</a>
+                        </h3>
+                        <p class="text-gray-500 text-sm mb-4">Learn which metrics actually matter, how to set up tracking, and how to use data to improve your marketing.</p>
+                        <a href="blog/analytics-and-tracking.html" class="text-brand-red text-sm font-medium hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8">
+        <div class="max-w-4xl mx-auto px-4 text-center text-gray-400 text-sm">
+            <p>&copy; 2026 Think<span class="text-brand-red">Ink</span>. All rights reserved.</p>
+            <p class="mt-2">A blog about digital marketing &mdash; SEO, social media, email, content, and analytics.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
